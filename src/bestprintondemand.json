@@ -1,0 +1,21 @@
+{
+  "author": "BestPrintOnDemand",
+  "createdAt": "2026-12-26",
+  "homepage": "https://bestprintondemand.co/data",
+  "identifier": "bestprintondemand",
+  "manifest": "https://bestprintondemand.co/mcp",
+  "meta": {
+    "avatar": "https://bestprintondemand.co/brand/profit-512.png",
+    "category": "tools",
+    "description": "Free keyless remote MCP server (36 read-only tools) comparing live Printful, Printify, Gelato, Tapstitch, CustomCat, PrintKK, Podbase, and Inkthreadable US/UK/EU/CA/AU costs, shipping, 2027 tariffs, and itemized Etsy/Shopify/TikTok Shop net profit.",
+    "tags": [
+      "print-on-demand",
+      "ecommerce",
+      "shopify",
+      "etsy",
+      "mcp"
+    ],
+    "title": "BestPrintOnDemand"
+  },
+  "schemaVersion": 1
+}
